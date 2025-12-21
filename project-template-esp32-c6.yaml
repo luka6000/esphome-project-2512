@@ -26,4 +26,4 @@ wifi:
 
 # In combination with the `ap` this allows the user
 # to provision wifi credentials to the device.
-captive_portal:
+# captive_portal:
